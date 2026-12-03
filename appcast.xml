@@ -5,17 +5,6 @@
     <link>https://polaris.chuongle.dev</link>
     <language>en</language>
     <item>
-      <title>Version 2.1.1</title>
-      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://github.com/onstonboy/polaris-dl/releases/download/v2.1.1/Polaris.dmg"
-        length="13926309"
-        type="application/octet-stream"
-        sparkle:edSignature="G9F7OqOCWuzMGnYru9v9kVIwP3jMqeg+VC2yNcQNm15zLNR2iywzxP2FjVeS82e/lyPCEnEalfrRKUaXIBYlBg=="/>
-    </item>
-    <item>
       <title>Version 1.1</title>
       <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
       <sparkle:version>1</sparkle:version>
@@ -256,6 +245,17 @@
         length="13800725"
         type="application/octet-stream"
         sparkle:edSignature="+c0CkSpC6XnfXeubUSA8V3DVnWbbbhzL6EuF+qO5RmtYG8I5XpyoJ/vb1gxym9uTjf2uPb9oTDeoDTfRy2DdAw=="/>
+    </item>
+    <item>
+      <title>Version 2.1.1</title>
+      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/onstonboy/polaris-dl/releases/download/v2.1.1/Polaris.dmg"
+        length="13926309"
+        type="application/octet-stream"
+        sparkle:edSignature="G9F7OqOCWuzMGnYru9v9kVIwP3jMqeg+VC2yNcQNm15zLNR2iywzxP2FjVeS82e/lyPCEnEalfrRKUaXIBYlBg=="/>
     </item>
   </channel>
 </rss>
