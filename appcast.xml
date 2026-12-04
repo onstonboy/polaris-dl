@@ -257,5 +257,16 @@
         type="application/octet-stream"
         sparkle:edSignature="G9F7OqOCWuzMGnYru9v9kVIwP3jMqeg+VC2yNcQNm15zLNR2iywzxP2FjVeS82e/lyPCEnEalfrRKUaXIBYlBg=="/>
     </item>
+    <item>
+      <title>Version 2.1.2</title>
+      <sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/onstonboy/polaris-dl/releases/download/v2.1.2/Polaris.dmg"
+        length="13950869"
+        type="application/octet-stream"
+        sparkle:edSignature="g+gK9+dt59oC4n7mtPEolvEN9MJhm7nw5L7bcOdATk931NgyHsmNmEn0Xi0xLGcyo9ddBGtTrw2rrtcRaUtvCA=="/>
+    </item>
   </channel>
 </rss>
